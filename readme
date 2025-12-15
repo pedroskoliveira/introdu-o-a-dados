@@ -1,0 +1,100 @@
+# 🏥 Predição de Mortalidade em Pacientes com SRAG
+
+## 📊 Análise Comparativa entre Regressão Logística e Árvore de Decisão
+
+[![Python](https://img.shields.io/badge/Python-3.9%2B-blue)](https://www.python.org/)
+[![Scikit-learn](https://img.shields.io/badge/Scikit--learn-1.3.0-orange)](https://scikit-learn.org/)
+[![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
+[![Status](https://img.shields.io/badge/Status-Concluído-success)]()
+[![Template](https://img.shields.io/badge/Template-BRACIS%202025-blueviolet)](https://bracis.sbc.org.br/2025/pt/bracis/)
+
+**Projeto Final - Introdução à Ciência de Dados**  
+**Curso:** Tecnologia em Sistemas para Internet  
+**Instituição:** Instituto Federal de Brasília  
+**Autores:** Pedro Simão Rodrigues de Oliveira e Sandro Nunes da Silva
+**Data:** Dezembro 2025
+
+---
+
+## 📖 Sumário
+
+- [📋 Sobre o Projeto](#-sobre-o-projeto)
+- [🎯 Objetivos](#-objetivos)
+- [📊 Base de Dados](#-base-de-dados)
+- [🛠️ Instalação e Execução](#️-instalação-e-execução)
+- [📁 Estrutura do Projeto](#-estrutura-do-projeto)
+- [🤖 Modelos Implementados](#-modelos-implementados)
+- [📈 Resultados Obtidos](#-resultados-obtidos)
+- [📄 Artigo Científico](#-artigo-científico)
+- [🎥 Vídeo de Apresentação](#-vídeo-de-apresentação)
+- [👥 Autores](#-autores)
+- [📚 Referências](#-referências)
+- [📄 Licença](#-licença)
+
+---
+
+## 📋 Sobre o Projeto
+
+Este projeto tem como objetivo desenvolver e comparar modelos de aprendizado de máquina para predição de mortalidade em pacientes com Síndrome Respiratória Aguda Grave (SRAG) no Brasil, utilizando dados públicos do SIVEP-Gripe (Sistema de Informação de Vigilância Epidemiológica da Gripe).
+
+### Contexto
+A pandemia de COVID-19 resultou em um aumento significativo nos casos de SRAG no Brasil, sobrecarregando o sistema de saúde. A identificação precoce de pacientes com maior risco de evolução desfavorável é crucial para otimizar recursos e melhorar os desfechos clínicos.
+
+### Métodos
+Foram implementados e comparados dois algoritmos de aprendizado de máquina:
+1. **Regressão Logística** (modelo linear com alta interpretabilidade)
+2. **Árvore de Decisão** (modelo não-linear com regras claras)
+
+---
+
+## 🎯 Objetivos
+
+### Objetivo Principal
+Desenvolver e comparar modelos preditivos para identificação de pacientes com SRAG com maior risco de evolução para óbito.
+
+### Objetivos Específicos
+- ✅ Coletar e preparar dados do SIVEP-Gripe (2021-2024)
+- ✅ Realizar análise exploratória e pré-processamento
+- ✅ Implementar modelo de Regressão Logística
+- ✅ Implementar modelo de Árvore de Decisão
+- ✅ Comparar desempenho dos modelos
+- ✅ Identificar variáveis mais relevantes
+- ✅ Produzir artigo científico completo
+- ✅ Criar ferramenta reprodutível para pesquisa
+
+---
+
+## 📊 Base de Dados
+
+### Fonte
+**OpenDataSUS - Ministério da Saúde**  
+🔗 https://opendatasus.saude.gov.br/dataset/srag-2021-a-2024
+
+### Período
+Janeiro 2021 a Dezembro 2024
+
+### Características
+- **Registros iniciais:** 198.463
+- **Registros após pré-processamento:** 86.163
+- **Variáveis:** 20+ características clínicas e demográficas
+- **Distribuição:** 84,9% cura vs 15,1% óbito
+
+### Principais Variáveis
+| Categoria | Variáveis |
+|-----------|-----------|
+| Demográficas | Idade, Sexo, Raça/Cor, Região |
+| Comorbidades | Cardiopatia, Diabetes, Obesidade, Doença Renal |
+| Sintomas | Febre, Tosse, Dispneia, Saturação O₂ |
+| Tratamento | UTI, Suporte Ventilatório |
+| Vacinação | Status vacinal contra COVID-19 |
+| Desfecho | Óbito (1) vs Cura (0) |
+
+---
+
+## 🛠️ Instalação e Execução
+
+### Pré-requisitos
+- Python 3.9 ou superior
+- Git
+- Ambiente virtual (recomendado)
+cd predicao-srag-covid
